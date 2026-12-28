@@ -277,3 +277,4 @@ VITE_SOCKET_URL=https://api.example.com
 
 Set `CLIENT_URL=https://your-frontend.example.com` on the API server and configure the Razorpay webhook URL to `https://api.example.com/api/webhooks/razorpay`.
 # Hotel-Booking-and-Reservation
+# Hotel-Booking-and-Reservation
